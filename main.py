@@ -10,14 +10,20 @@ Draft candidates:
 
 The second candidate reads like a shopping list rather than a recipe;
 it never tells the reader what to actually do with anything.
+
+Revision: the final line turns the list into actions (whisk, top),
+adds the one non-obvious move that makes it taste deliberate (a pinch
+of salt), thaws the berries so the bowl is actually edible in five
+minutes, and states the protein payoff as a number instead of a vibe.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "Greek yogurt, cottage cheese, frozen berries, granola, honey "
-    "and chia in one bowl: cold, creamy, crunchy, done in five minutes."
+    "Whisk Greek yogurt with cottage cheese and honey, top with "
+    "thawed berries, granola, chia and a pinch of salt: cold, "
+    "creamy, crunchy, 35g protein in five minutes."
 )
 
 
